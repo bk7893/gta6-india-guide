@@ -1,0 +1,18 @@
+title: "BK — GTA 6 India"
+description: "Verified GTA 6 buying guides for Indian players. Real prices in rupees, confirmed facts labelled, no fake leaks."
+author: "Karthik (BK)"
+lang: en-IN
+# Configured for a GitHub Pages project site in a repo named
+# exactly "gta6-india-guide" under the bk7893 account.
+# If the repo gets a different name, baseurl must be changed to
+# "/<that-name>" BEFORE uploading, or internal links will break.
+url: "https://bk7893.github.io"
+baseurl: "/gta6-india-guide"
+permalink: pretty
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
+exclude:
+  - README-PUBLISH.md
+  - Gemfile
+  - Gemfile.lock
